@@ -1,0 +1,84 @@
+.container{
+    width: 1365px;
+    margin: 0 auto;
+}
+a{
+    text-decoration: none;
+    color: white;
+}
+ul{
+    list-style: none;
+    display: flex;
+    gap: 50px;
+    left: 500px;
+    top: 50px;
+    position: absolute;
+}
+img{
+    width: 1360px;
+    height: 767px;
+}
+h1{
+    color: white;
+    top: 30px;
+    left: 200px;
+    position: absolute;
+}
+header{
+    border-bottom: 1px solid black;
+}
+.searchh img{
+    top: 50px;
+    left: 1150px;
+    position: absolute;
+    width: 50px;
+    height: 50px;
+}
+.shopp img{
+    top: 50px;
+    left: 1220px;
+    position: absolute;
+    width: 50px;
+    height: 50px;
+}
+.logoo img{
+    top: 50px;
+    left: 140px;
+    position: absolute;
+    width: 50px;
+    height: 50px;
+}
+body{
+    background-color: white;
+    color: black;
+    left: 160px;
+    position: absolute;
+}
+
+button{
+    width: 50px;
+    height: 50px;
+    left: 1290px;
+    top: 50px;
+    position: absolute;
+    border-radius: 6px;
+    border: none;
+}
+button:hover{
+    background-color: burlywood;
+}
+body.night{
+    background-color: black;
+    color: white;
+}
+body.night .item{
+    background-color: #1a241a;
+}
+header a:hover {
+    color: orange;
+    border-bottom: 1px solid orange;
+}
+#carouselExample{
+    width: 1360px;
+    height: 1360px;
+}
